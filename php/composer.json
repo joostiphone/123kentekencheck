@@ -1,0 +1,17 @@
+{
+    "name": "kentekencheck/api-client",
+    "description": "PHP-client voor de 123kentekencheck.nl kentekendata-API (RDW-voertuigdata, APK, terugroepacties, waarde-indicatie).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["kenteken", "rdw", "apk", "voertuig", "api"],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "KentekenCheck\\": "src/"
+        }
+    }
+}

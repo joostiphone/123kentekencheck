@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net6.0;net8.0</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>KentekenCheck.ApiClient</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>123kentekencheck.nl</Authors>
+    <Description>.NET-client voor de 123kentekencheck.nl kentekendata-API (RDW-voertuigdata, APK, terugroepacties, waarde-indicatie).</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://123kentekencheck.nl/api/docs</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/123kentekencheck/api-clients</RepositoryUrl>
+    <PackageTags>kenteken;rdw;apk;voertuig;api</PackageTags>
+  </PropertyGroup>
+
+</Project>
